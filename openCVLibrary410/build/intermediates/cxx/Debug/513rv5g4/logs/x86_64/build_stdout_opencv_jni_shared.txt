@@ -1,0 +1,2 @@
+ninja: Entering directory `C:\Users\ASUS\AndroidStudioProjects\ShapeDetector\openCVLibrary410\.cxx\Debug\513rv5g4\x86_64'
+ninja: no work to do.
